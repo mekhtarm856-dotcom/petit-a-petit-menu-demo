@@ -1,0 +1,478 @@
+{
+  "source": "Simple Burger Fast Food Menu 2.pdf",
+  "currency": "MRU",
+  "brand": {
+    "name": "Petit à Petit",
+    "mascot": "img/mascot.webp",
+    "wordmark": "img/wordmark.webp",
+    "phone": "49299999",
+    "phoneIntl": "+22249299999",
+    "colors": {
+      "sun": "#ffc107",
+      "sunLight": "#ffd54a",
+      "night": "#12100a",
+      "ink": "#17140a",
+      "cream": "#fff6dc",
+      "accent": "#e0231b"
+    },
+    "hero": "double-cheese",
+    "id": "pap",
+    "kit": {
+      "bg": "#ffc107",
+      "ink": "#17140a",
+      "band": "#12100a",
+      "bandText": "#ffc107",
+      "tint": true
+    }
+  },
+  "categories": [
+    {
+      "id": "burgers",
+      "name": {
+        "ar": "البرغر",
+        "fr": "Burgers",
+        "en": "Burgers"
+      },
+      "theme": "night"
+    },
+    {
+      "id": "sandwiches",
+      "name": {
+        "ar": "ساندويتش وتاكوس",
+        "fr": "Sandwichs & tacos",
+        "en": "Sandwiches & tacos"
+      },
+      "theme": "sun"
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "ar": "المشروبات",
+        "fr": "Boissons",
+        "en": "Drinks"
+      },
+      "theme": "night",
+      "cold": true
+    },
+    {
+      "id": "sweets",
+      "name": {
+        "ar": "الحلويات",
+        "fr": "Douceurs",
+        "en": "Sweets"
+      },
+      "theme": "sun"
+    }
+  ],
+  "items": [
+    {
+      "id": "cheese-burger",
+      "cat": "burgers",
+      "price": 150,
+      "name": {
+        "ar": "تشيز برغر",
+        "fr": "Cheese Burger",
+        "en": "Cheese Burger"
+      },
+      "size": [
+        715,
+        602
+      ]
+    },
+    {
+      "id": "double-cheese",
+      "cat": "burgers",
+      "price": 200,
+      "best": true,
+      "name": {
+        "ar": "دبل تشيز",
+        "fr": "Double Cheese",
+        "en": "Double Cheese"
+      },
+      "size": [
+        646,
+        608
+      ]
+    },
+    {
+      "id": "triple-cheese",
+      "cat": "burgers",
+      "price": 250,
+      "name": {
+        "ar": "تريبل تشيز",
+        "fr": "Triple Cheese",
+        "en": "Triple Cheese"
+      },
+      "size": [
+        714,
+        697
+      ]
+    },
+    {
+      "id": "chicken-burger",
+      "cat": "burgers",
+      "price": 150,
+      "name": {
+        "ar": "برغر دجاج",
+        "fr": "Chicken Burger",
+        "en": "Chicken Burger"
+      },
+      "size": [
+        750,
+        621
+      ]
+    },
+    {
+      "id": "double-chicken",
+      "cat": "burgers",
+      "price": 200,
+      "best": true,
+      "name": {
+        "ar": "دبل دجاج",
+        "fr": "Double Chicken",
+        "en": "Double Chicken"
+      },
+      "size": [
+        748,
+        667
+      ]
+    },
+    {
+      "id": "special-burger",
+      "cat": "burgers",
+      "price": 200,
+      "name": {
+        "ar": "برغر سبيشال",
+        "fr": "Special Burger",
+        "en": "Special Burger"
+      },
+      "size": [
+        711,
+        627
+      ]
+    },
+    {
+      "id": "steak-sandwich",
+      "cat": "sandwiches",
+      "price": 200,
+      "best": true,
+      "name": {
+        "ar": "ساندويتش ستيك",
+        "fr": "Sandwich Steak",
+        "en": "Steak Sandwich"
+      },
+      "size": [
+        730,
+        398
+      ]
+    },
+    {
+      "id": "arabian-sandwich",
+      "cat": "sandwiches",
+      "price": 200,
+      "name": {
+        "ar": "ساندويتش عربي",
+        "fr": "Sandwich Arabe",
+        "en": "Arabian Sandwich"
+      },
+      "size": [
+        748,
+        732
+      ]
+    },
+    {
+      "id": "tacos-cheese-burger",
+      "cat": "sandwiches",
+      "price": 180,
+      "name": {
+        "ar": "تاكوس تشيز برغر",
+        "fr": "Tacos Cheese Burger",
+        "en": "Tacos Cheese Burger"
+      },
+      "size": [
+        746,
+        577
+      ]
+    },
+    {
+      "id": "wrap-crispy",
+      "cat": "sandwiches",
+      "price": 150,
+      "name": {
+        "ar": "راب دجاج كرسبي",
+        "fr": "Wrap Crispy Chicken",
+        "en": "Crispy Chicken Wrap"
+      },
+      "size": [
+        749,
+        463
+      ]
+    },
+    {
+      "id": "xl-wrap-crispy",
+      "cat": "sandwiches",
+      "price": 250,
+      "best": true,
+      "name": {
+        "ar": "راب كرسبي XL",
+        "fr": "XL Wrap Crispy",
+        "en": "XL Crispy Wrap"
+      },
+      "size": [
+        748,
+        704
+      ]
+    },
+    {
+      "id": "tacos-crispy",
+      "cat": "sandwiches",
+      "price": 180,
+      "name": {
+        "ar": "تاكوس كرسبي أوريجينال",
+        "fr": "Original Tacos Crispy",
+        "en": "Original Crispy Tacos"
+      },
+      "size": [
+        748,
+        659
+      ]
+    },
+    {
+      "id": "tenders",
+      "cat": "sandwiches",
+      "price": 200,
+      "name": {
+        "ar": "تندرز",
+        "fr": "Tenders",
+        "en": "Tenders"
+      },
+      "size": [
+        741,
+        745
+      ]
+    },
+    {
+      "id": "milkshake",
+      "cat": "drinks",
+      "price": 140,
+      "flavors": [
+        "fraise",
+        "vanille",
+        "chocolat"
+      ],
+      "name": {
+        "ar": "ميلك شيك",
+        "fr": "Milk-shake",
+        "en": "Milkshake"
+      },
+      "size": [
+        704,
+        539
+      ]
+    },
+    {
+      "id": "avocado-juice",
+      "cat": "drinks",
+      "price": 100,
+      "name": {
+        "ar": "عصير أفوكادو",
+        "fr": "Jus d’avocat",
+        "en": "Avocado Juice"
+      },
+      "size": [
+        537,
+        699
+      ]
+    },
+    {
+      "id": "mojito",
+      "cat": "drinks",
+      "price": 80,
+      "name": {
+        "ar": "موهيتو",
+        "fr": "Mojito",
+        "en": "Mojito"
+      },
+      "size": [
+        380,
+        593
+      ]
+    },
+    {
+      "id": "pancake",
+      "cat": "sweets",
+      "price": 100,
+      "flavors": [
+        "nutella",
+        "lotus",
+        "kinder",
+        "oreo"
+      ],
+      "name": {
+        "ar": "بان كيك",
+        "fr": "Pancake",
+        "en": "Pancake"
+      },
+      "size": [
+        621,
+        662
+      ],
+      "plusGroup": "pancake"
+    }
+  ],
+  "flavors": {
+    "fraise": {
+      "ar": "فراولة",
+      "fr": "Fraise",
+      "en": "Strawberry"
+    },
+    "vanille": {
+      "ar": "فانيليا",
+      "fr": "Vanille",
+      "en": "Vanilla"
+    },
+    "chocolat": {
+      "ar": "شوكولاتة",
+      "fr": "Chocolat",
+      "en": "Chocolate"
+    },
+    "nutella": {
+      "ar": "نوتيلا",
+      "fr": "Nutella",
+      "en": "Nutella"
+    },
+    "lotus": {
+      "ar": "لوتس",
+      "fr": "Lotus",
+      "en": "Lotus"
+    },
+    "kinder": {
+      "ar": "كيندر",
+      "fr": "Kinder",
+      "en": "Kinder"
+    },
+    "oreo": {
+      "ar": "أوريو",
+      "fr": "Oreo",
+      "en": "Oreo"
+    }
+  },
+  "extras": [
+    {
+      "id": "frite",
+      "price": 30,
+      "name": {
+        "ar": "بطاطس مقلية",
+        "fr": "Frite",
+        "en": "Fries"
+      },
+      "group": "paid"
+    },
+    {
+      "id": "oeuf",
+      "price": 30,
+      "name": {
+        "ar": "بيض",
+        "fr": "Œuf",
+        "en": "Egg"
+      },
+      "group": "paid"
+    },
+    {
+      "id": "fromage",
+      "price": 30,
+      "name": {
+        "ar": "جبن",
+        "fr": "Fromage",
+        "en": "Cheese"
+      },
+      "group": "paid"
+    },
+    {
+      "id": "piment",
+      "price": 0,
+      "name": {
+        "ar": "فلفل حار",
+        "fr": "Piment",
+        "en": "Chilli"
+      },
+      "group": "free"
+    },
+    {
+      "id": "sauce",
+      "price": 0,
+      "name": {
+        "ar": "صلصة",
+        "fr": "Sauce",
+        "en": "Sauce"
+      },
+      "group": "free"
+    },
+    {
+      "id": "ketchup",
+      "price": 0,
+      "name": {
+        "ar": "كاتشب",
+        "fr": "Ketchup",
+        "en": "Ketchup"
+      },
+      "group": "free"
+    },
+    {
+      "id": "glace",
+      "price": 50,
+      "name": {
+        "ar": "آيس كريم",
+        "fr": "Glace",
+        "en": "Ice cream"
+      },
+      "group": "pancake"
+    }
+  ],
+  "offers": [
+    {
+      "id": "frite-boisson",
+      "price": 50,
+      "name": {
+        "ar": "بطاطس + مشروب",
+        "fr": "Frite + boisson",
+        "en": "Fries + drink"
+      }
+    },
+    {
+      "id": "frite-boisson-dessert",
+      "price": 100,
+      "name": {
+        "ar": "بطاطس + مشروب + تحلية صغيرة",
+        "fr": "Frite + boisson + petit dessert",
+        "en": "Fries + drink + small dessert"
+      }
+    }
+  ],
+  "extraGroups": [
+    {
+      "id": "paid",
+      "name": {
+        "ar": "إضافات مدفوعة",
+        "fr": "Suppléments payants",
+        "en": "Paid extras"
+      }
+    },
+    {
+      "id": "free",
+      "name": {
+        "ar": "إضافات مجانية",
+        "fr": "Suppléments gratuits",
+        "en": "Free extras"
+      }
+    },
+    {
+      "id": "pancake",
+      "name": {
+        "ar": "مع البان كيك",
+        "fr": "Avec le pancake",
+        "en": "With pancake"
+      }
+    }
+  ]
+}
